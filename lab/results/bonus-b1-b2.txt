@@ -1,0 +1,10 @@
+=== B1: Confidence Threshold Comparison ===
+threshold=0.0: skipped=[] -> recall=- Nơi ở hiện tại: Vũng Tàu | - Nghề nghiệp hiện tại: data analyst
+threshold=0.7: skipped=['location', 'profession'] -> recall=- Nơi ở hiện tại: Đà Nẵng | - Nghề nghiệp hiện tại: backend engineer
+
+=== B2: Controlled Memory Decay Comparison ===
+before_decay (step=5, bytes=123): retentions={'name': 1.0, 'location': 0.8123, 'favorite_food': 0.8706, 'pet': 0.8706}
+before_decay recall: - Tên: Thu Trang | - Nơi ở hiện tại: Huế | - Món ăn yêu thích: mì Quảng | - Thú cưng: corgi tên Bơ
+after_decay (step=24, bytes=42): retentions={'name': 0.4555, 'location': 0.2176, 'favorite_food': 0.2333, 'pet': 0.2333}
+pruned=['location', 'favorite_food', 'pet']
+after_decay recall: - Tên: Thu Trang
